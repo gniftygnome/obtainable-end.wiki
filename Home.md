@@ -10,7 +10,7 @@ As of 1.0.1 and 1.1.1, breaking an End Portal Frame will drop a block of End Sto
 
 ## Configuration and Features
 
-At the moment, there are no configuration options, and the list of features is short and sweet:
+At the moment, there is one configuration option to disable the global portal frame completion sound, and the list of features is short and sweet:
 
 * Add a recipe for End Portal Frame pieces (requires a Nether Star and End Stone).
 * Allow players to break End Portal Frame pieces (slowly, like Obsidian).

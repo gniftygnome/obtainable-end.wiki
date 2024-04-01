@@ -10,10 +10,16 @@ As of 1.0.1 and 1.1.1, breaking an End Portal Frame will drop a block of End Sto
 
 ## Configuration and Features
 
-At the moment, there is one configuration option to disable the global portal frame completion sound, and the list of features is short and sweet:
+The configuration file will be located in the config directory and named `obtainable-end.toml`.
 
-* Add a recipe for End Portal Frame pieces (requires a Nether Star and End Stone).
-* Allow players to break End Portal Frame pieces (slowly, like Obsidian).
-* Break associated End Portal blocks when an End Portal Frame piece is broken.
-* Make End Portal Frames easier to place by correcting orientation when complete.
-* Generate a global sound indicating a new End Portal Frame has been completed.
+* Configuration Options
+  * Disable the global portal frame completion sound.
+  * Enable End Portal Frame wither immunity.
+
+* Features
+  * Add a recipe for End Portal Frame pieces (requires a Nether Star and End Stone).
+  * Allow players to break End Portal Frame pieces (slowly, like Obsidian).
+  * Break associated End Portal blocks when an End Portal Frame piece is broken.
+  * Make End Portal Frames easier to place by correcting orientation when complete.
+  * Generate a global sound indicating a new End Portal Frame has been completed.
+  * Disable End Portal Frame wither immunity by default (makes wither cages trivial).

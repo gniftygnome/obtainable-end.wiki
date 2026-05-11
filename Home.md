@@ -10,7 +10,7 @@ As of 1.0.1 and 1.1.1, breaking an End Portal Frame will drop a block of End Sto
 
 ## Configuration and Features
 
-The configuration file will be located in the config directory and named `obtainable-end.toml`.
+The configuration file will be located in the config directory and named `obtainable_end.toml` (prior to 26.1, `obtainable-end.toml`).
 
 * Configuration Options
   * Disable the global portal frame completion sound.
